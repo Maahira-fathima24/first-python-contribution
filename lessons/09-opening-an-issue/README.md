@@ -1,7 +1,7 @@
 # Lesson 09: Opening a good issue
 
 **Time:** 3 minute video · 30 minute exercise
-**You'll need:** this repo cloned (Lesson 05)
+**You'll need:** this repo cloned (Lesson 03) and your venv active (Lesson 05)
 
 Sometimes there's no issue to pick up: you found a bug yourself, or a docs
 page that's wrong, or you want a feature. Then **you** open the issue. A
