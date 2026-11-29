@@ -6,7 +6,7 @@
 By the end of this lesson you'll have a merged pull request in a public
 repository: this one.
 
-## Three words you'll use forever
+## Four words you'll use forever
 
 | Word | What it means |
 |---|---|
