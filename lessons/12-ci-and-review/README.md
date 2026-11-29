@@ -191,6 +191,10 @@ git push --force-with-lease
 changes staged**, so the next commit contains everything. Write a commit
 message that describes the whole change (Lesson 10).
 
+Only do this on a branch that is up to date with `upstream/main`, as yours
+is after the rebase in section 2. On a branch that is behind, the new
+commit would also undo the newer upstream changes: rebase first.
+
 The other common way, which lets you choose commit by commit, is an
 interactive rebase:
 
