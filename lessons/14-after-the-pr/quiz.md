@@ -17,7 +17,7 @@ A short thank-you. If it's unclear, ask once whether a different, smaller
 change would be welcome, then accept the answer.
 </details>
 
-**3. What does "Allow edits by maintainers" let maintainers do?**
+**3. What does "Allow edits from maintainers" let maintainers do?**
 
 <details><summary>Answer</summary>
 
