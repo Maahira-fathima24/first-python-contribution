@@ -51,7 +51,7 @@ Two more endings you'll meet:
 - **A bot marks the PR "stale" and closes it** after inactivity. If you're
   still interested, comment before it closes.
 - **A maintainer finishes it for you**, pushing to your branch (that's what
-  the **Allow edits by maintainers** checkbox allows) or re-doing it. You
+  the **Allow edits from maintainers** checkbox allows) or re-doing it. You
   usually still get credit, often as a `Co-authored-by:` line. That's a
   success, not a failure.
 
