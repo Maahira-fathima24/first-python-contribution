@@ -196,8 +196,8 @@ def greet(name: str) -> str:
 
 > Step five. Write the function. Create the second file.
 
-> The text in triple quotes is a docstring. It says what the module, or the
-> function, is for.
+> The text in triple quotes is a docstring. It explains the purpose of the
+> module or the function.
 
 > {name: str|Name, colon, s t r}, and the arrow, are type hints. They say
 > that name is a string, and so is the result.
@@ -344,7 +344,7 @@ code:
 (.venv) $ gh pr view --comments
 ```
 
-> Step ten. Watch {CI|C I}. Run {gh pr checks --watch|g h, p r, checks, dash
+> Step ten. Watch {CI|C I}. Run {gh pr checks --watch|g h p r checks, dash
 > dash watch}.
 
 > One check runs. It is called test. It runs ruff format, ruff check and
