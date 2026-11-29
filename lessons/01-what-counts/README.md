@@ -87,5 +87,7 @@ well.
 3. **Part 3:** a real Python project: finding an issue, passing CI,
    handling review.
 4. **Part 4:** being a good contributor, including using AI tools honestly.
+5. **Part 5:** the capstone: a merged pull request in a real project you
+   choose.
 
 Next: [Lesson 02: your first PR, entirely in the browser](../02-first-pr-in-browser/).
