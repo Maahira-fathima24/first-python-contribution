@@ -186,6 +186,7 @@ bullets:
 - Part 2 | Real tools: git, GitHub CLI, virtualenvs, pytest, ruff.
 - Part 3 | A real Python project: finding an issue, passing CI, handling review.
 - Part 4 | Being a good contributor, including using AI tools honestly.
+- Part 5 | The capstone: a merged pull request in a real project you choose.
 
 > Here is where the course goes. Part one. You open your first pull request
 > today, in the browser, with nothing to install.
@@ -197,6 +198,8 @@ bullets:
 > checks, and handle review.
 
 > Part four. Being a good contributor. That includes using A I tools honestly.
+
+> Part five. The capstone. A merged pull request, in a real project that you choose.
 
 ## Scene 10: Your task
 visual: slide
