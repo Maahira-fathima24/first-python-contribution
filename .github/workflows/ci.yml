@@ -23,6 +23,8 @@ jobs:
       - run: uv run pytest
       - name: Run the commands shown in lessons
         run: uv run python tools/test_commands.py
+      - name: Walk the learner path through the lessons that need a fork
+        run: uv run python tools/test_learner_path.py
 
   windows:
     # Windows learners use Git Bash (Lesson 03), so the lesson commands run
@@ -37,3 +39,5 @@ jobs:
       - run: uv run pytest
       - name: Run the commands shown in lessons
         run: uv run python tools/test_commands.py
+      - name: Walk the learner path through the lessons that need a fork
+        run: uv run python tools/test_learner_path.py
