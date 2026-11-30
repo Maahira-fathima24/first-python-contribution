@@ -10,6 +10,7 @@ read the fix.
 | If you see... | Go to |
 |---|---|
 | `Support for password authentication was removed` / `Authentication failed` | [1. Login problems](#1-login-problems) |
+| `You appear to be running in MinTTY without pseudo terminal support` (Windows) | [1. Login problems](#1-login-problems) |
 | `Permission to OWNER/REPO.git denied` / `returned error: 403` | [2. Pushing to the wrong repo](#2-pushing-to-the-original-repo-instead-of-your-fork) |
 | `Your local changes ... would be overwritten by checkout` | [3. Can't switch branches](#3-cant-switch-branches) |
 | You committed on `main` by mistake | [4. Committed to main](#4-committed-to-main-by-mistake) |
@@ -56,6 +57,20 @@ let it handle git's credentials too:
 gh auth login
 gh auth setup-git
 gh auth status
+```
+
+**On Windows, `gh auth login` stops with this instead of asking questions:**
+
+```text
+You appear to be running in MinTTY without pseudo terminal support.
+To learn about workarounds for this error, run:  gh help mintty
+```
+
+Git Bash, as Git for Windows installs it by default, can't show gh's menus.
+Put `winpty` in front, for this command only:
+
+```bash norun
+winpty gh auth login
 ```
 
 ## 2. Pushing to the original repo instead of your fork
