@@ -25,7 +25,10 @@ tools every Python contributor uses:
 | gh | `brew install gh` ([Homebrew](https://brew.sh)) or the installer from [cli.github.com](https://cli.github.com) | `winget install --id GitHub.cli` | [cli.github.com instructions](https://github.com/cli/cli/blob/trunk/docs/install_linux.md) |
 | Python | Installer from [python.org/downloads](https://www.python.org/downloads/) | Installer from [python.org/downloads](https://www.python.org/downloads/) | `sudo apt install python3 python3-venv python3-pip` |
 
-On Windows, tick **Add python.exe to PATH** in the Python installer.
+On Windows, python.org's download button gives you the **Python install
+manager**. Install it: it adds the `py` command this course uses, and the
+first time you run `py` it downloads the newest Python. If you choose the
+standalone installer instead, tick **Add python.exe to PATH** in it.
 
 Close and reopen your terminal after installing, so it finds the new tools.
 
@@ -78,7 +81,13 @@ gh auth login
 4. **How would you like to authenticate?** Login with a web browser
 
 gh shows a one-time code and opens your browser. Paste the code, approve, and
-come back. Check it worked:
+come back.
+
+> **Windows:** if you get an error that mentions MinTTY instead of the
+> questions, Git Bash can't show gh's menus on your install. Run
+> `winpty gh auth login` instead. The questions are the same.
+
+Check it worked:
 
 ```bash norun
 gh auth status
