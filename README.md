@@ -3,6 +3,8 @@
 A free video course that takes you from "I've never opened a pull request"
 to a merged contribution to a real Python project.
 
+🎓 **Watch it free on Udemy:** [Your First Open Source Contribution with Python and GitHub](https://www.udemy.com/course/your-first-open-source-contribution-with-python-and-github/)
+
 - **Lesson 02 needs no install.** You open your first pull request in the
   browser. A bot checks it and merges it within a minute.
 - **Then the real tools:** git, GitHub CLI, virtualenvs, pytest, ruff,
