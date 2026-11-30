@@ -32,8 +32,10 @@ your first commit. A bot checks it and, when it's right, merges it.
 
 Lessons and video scripts are drafted with AI and **reviewed by a human
 before anything is published**. Commands shown in lessons are run in CI
-(`tools/test_commands.py`); the few that need your own account, like logging
-in, are marked and explained. Videos are generated from the scripts in this repo
+(`tools/test_commands.py`), on Linux and on Windows in Git Bash. The ones
+that need your own fork run there too, against a stand-in fork
+(`tools/test_learner_path.py`); only steps that need GitHub itself, like
+logging in, are left out, and they are marked and explained. Videos are generated from the scripts in this repo
 (`tools/render_video.py`), so fixing a mistake means fixing a text file and
 re-rendering. If you spot something wrong, please
 [open an issue](https://github.com/thejesh23/first-python-contribution/issues) — that's a contribution too.

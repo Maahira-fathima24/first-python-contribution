@@ -27,6 +27,7 @@ uv run ruff check .
 uv run python tools/check_lessons.py
 uv run pytest
 uv run python tools/test_commands.py
+uv run python tools/test_learner_path.py
 ```
 
 **Lesson format:** each lesson is a folder `lessons/NN-slug/` with
